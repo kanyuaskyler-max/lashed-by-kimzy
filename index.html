@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lashed by Kimzy | Kenya's #1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&family=Great+Vibes&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --baby-pink: #FFD1DC;
+            --sky-blue: #89CFF0;
+            --luxury-black: #050505;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--luxury-black);
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        /* FLOATING VIBE TEXT GENERATOR */
+        .vibe-text {
+            position: absolute;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.18;
+            z-index: -1;
+            pointer-events: none;
+            animation: floatMove var(--speed) infinite linear;
+            font-size: 0.9rem;
+            white-space: nowrap;
+        }
+
+        @keyframes floatMove {
+            from { transform: translateY(110vh) rotate(0deg); }
+            to { transform: translateY(-20vh) rotate(10deg); }
+        }
+
+        .bg-canvas {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: #000;
+            z-index: -2;
+        }
+
+        .main-title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 5rem;
+            text-align: center;
+            background: linear-gradient(to right, var(--sky-blue), var(--baby-pink), var(--sky-blue));
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 4s linear infinite;
+        }
+
+        @keyframes shine { to { background-position: 200% center; } }
+
+        main { height: 100vh; scroll-snap-type: y mandatory; overflow-y: scroll; scrollbar-width: none; }
+        main::-webkit-scrollbar { display: none; }
+
+        section {
+            height: 100vh; width: 100%; display: flex; flex-direction: column;
+            justify-content: center; align-items: center; scroll-snap-align: start;
+            padding: 20px; text-align: center;
+        }
+
+        .baddie-card {
+            background: var(--glass);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 40px;
+            padding: 30px 20px;
+            width: 100%;
+            max-width: 420px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.9);
+            border-top: 2px solid var(--sky-blue);
+        }
+
+        .spicy-badge {
+            background: linear-gradient(45deg, var(--sky-blue), var(--baby-pink));
+            color: black; padding: 6px 16px; border-radius: 25px;
+            font-weight: 800; font-size: 0.7rem; display: inline-block; margin-bottom: 15px;
+        }
+
+        .rule-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left;
+        }
+
+        .rule-box {
+            background: rgba(0,0,0,0.5); padding: 12px; border-radius: 20px; font-size: 0.75rem;
+        }
+
+        .do { border-left: 3px solid var(--sky-blue); color: var(--sky-blue); }
+        .dont { border-left: 3px solid var(--baby-pink); color: var(--baby-pink); }
+
+        .warning-box {
+            background: rgba(255, 209, 220, 0.1);
+            color: var(--baby-pink); padding: 12px; border-radius: 15px;
+            font-size: 0.7rem; margin-top: 15px; border: 1px dashed var(--baby-pink);
+        }
+
+        .btn-slay {
+            background: linear-gradient(45deg, var(--sky-blue), var(--baby-pink));
+            color: black; border: none; padding: 20px; border-radius: 50px;
+            font-weight: 900; text-transform: uppercase; width: 100%; cursor: pointer;
+            margin-top: 20px; font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-canvas" id="vibe-container"></div>
+
+    <main>
+        <section>
+            <div class="spicy-badge">🇰🇪 KENYA'S #1 LASH TECH</div>
+            <h1 class="main-title">Lashed by Kimzy</h1>
+            <div class="baddie-card">
+                <h2 style="font-family:'Bebas Neue'; font-size: 2.5rem; letter-spacing: 2px;">EXCLUSIVE GLAM 🩵</h2>
+                <p style="font-size: 0.9rem;">House calls available. Luxury clusters. Payment after service.</p>
+                <button class="btn-slay" onclick="go(1)">Enter the Studio 🩷</button>
+            </div>
+        </section>
+
+        <section>
+            <div class="baddie-card" style="border-top-color: var(--baby-pink);">
+                <div class="spicy-badge">Maintenance Rulebook</div>
+                <h2 style="font-family:'Bebas Neue'; font-size: 2.2rem;">THE COMMANDMENTS 💅</h2>
+                
+                <div class="rule-grid">
+                    <div class="rule-box do">
+                        <b>✅ DO'S</b><br>
+                        • Brush daily<br>
+                        • Lash bath 3x/week<br>
+                        • Sleep on back<br>
+                        • Be gentle
+                    </div>
+                    <div class="rule-box dont">
+                        <b>❌ DON'TS</b><br>
+                        • NO Scrubbing<br>
+                        • NO Pulling/Picking<br>
+                        • NO Water (24hrs)<br>
+                        • NO Oil products
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    ⚠️ READ CAREFULLY: Lashes last 4-5 WEEKS for queens who maintain. 
+                    If you pick, rub, or use oil, they WILL fall off in 3 DAYS. 🖤
+                </div>
+
+                <button class="btn-slay" onclick="go(2)">Get Lashed 💸</button>
+            </div>
+        </section>
+
+        <section>
+            <h1 class="main-title" style="font-size: 4rem;">Secure The Slay</h1>
+            <div class="baddie-card">
+                <p style="letter-spacing: 3px; font-weight: 800; opacity: 0.7;">FULL SET GLAM</p>
+                <h2 style="font-size: 5.5rem; color: var(--sky-blue); margin: 10px 0;">KSh 500</h2>
+                <p style="font-weight: 800; color: var(--baby-pink);">PAY AFTER SERVICE</p>
+                
+                <a href="https://wa.me/254712681239" style="text-decoration:none;">
+                    <button class="btn-slay" style="background:#25D366; color:white;">WhatsApp Me 📲</button>
+                </a>
+                <p style="margin-top: 15px; font-weight: 600;">+254 712 681 239</p>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // LIST OF YOUR SPECIFIC VIBES
+        const vibes = [
+            'Lashed Baddie Girly', 
+            'Lashed Streetwear Girly', 
+            'Lashed Girlies Girly', 
+            'Lashed Clean Girly',
+            'EXCLUSIVE GLAM',
+            '👁️', '✨', '💅', '🩵', '🩷'
+        ];
+
+        const container = document.getElementById('vibe-container');
+        for (let i = 0; i < 35; i++) {
+            const el = document.createElement('div');
+            el.className = 'vibe-text';
+            el.innerHTML = vibes[Math.floor(Math.random() * vibes.length)];
+            el.style.left = Math.random() * 95 + 'vw';
+            el.style.top = Math.random() * 100 + 'vh';
+            el.style.setProperty('--speed', (Math.random() * 10 + 10) + 's');
+            el.style.animationDelay = Math.random() * 10 + 's';
+            el.style.color = i % 2 === 0 ? 'var(--sky-blue)' : 'var(--baby-pink)';
+            container.appendChild(el);
+        }
+
+        function go(id) {
+            document.querySelectorAll('section')[id].scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
